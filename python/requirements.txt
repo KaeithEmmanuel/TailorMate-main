@@ -1,0 +1,9 @@
+av
+body_matrix
+opencv-python
+mediapipe
+Pillow
+seaborn
+torch
+torchvision
+flask
