@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/React_Native-Mobile-blue?logo=react" />
+  <img src="./assests/logo.png" />
   <img src="https://img.shields.io/badge/Expo-Framework-black?logo=expo" />
   <img src="https://img.shields.io/badge/Python-Backend-yellow?logo=python" />
   <img src="https://img.shields.io/badge/OpenCV-Computer_Vision-green?logo=opencv" />
