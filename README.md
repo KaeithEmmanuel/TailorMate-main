@@ -8,10 +8,10 @@
 </p>
 
 <p align="center">
-  <img src="./assests/logo.png" />
-  <img src="https://img.shields.io/badge/Expo-Framework-black?logo=expo" />
-  <img src="https://img.shields.io/badge/Python-Backend-yellow?logo=python" />
-  <img src="https://img.shields.io/badge/OpenCV-Computer_Vision-green?logo=opencv" />
+  <img src="https://drive.google.com/file/d/1zxQBDmoGjEWUgOs7a7eyE_U1hffvx1mR/view?usp=sharing" />
+  <img src="https://drive.google.com/file/d/1_3ZAmfVOL4gb5Tn6S2RSuEeb86p2nYzj/view?usp=sharing" />
+  <img src="https://drive.google.com/file/d/1KDnFZBbEbtyYUvfwhsCpSdizWE7pEpwv/view?usp=sharing" />
+  <img src="https://drive.google.com/file/d/1OZKWhSHaJTmKEy00bU3DnF5YTvIBzEQi/view?usp=sharing" />
   <img src="https://img.shields.io/badge/MediaPipe-Pose_Detection-blue" />
   <img src="https://img.shields.io/badge/MongoDB-Database-green?logo=mongodb" />
 </p>
