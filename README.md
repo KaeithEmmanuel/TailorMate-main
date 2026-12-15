@@ -7,15 +7,6 @@
   An intelligent mobile application that automates human body measurements using Computer Vision, MediaPipe, and OpenCV.
 </p>
 
-<p align="center">
-  <img src="https://drive.google.com/file/d/1zxQBDmoGjEWUgOs7a7eyE_U1hffvx1mR/view?usp=sharing" />
-  <img src="https://drive.google.com/file/d/1_3ZAmfVOL4gb5Tn6S2RSuEeb86p2nYzj/view?usp=sharing" />
-  <img src="https://drive.google.com/file/d/1KDnFZBbEbtyYUvfwhsCpSdizWE7pEpwv/view?usp=sharing" />
-  <img src="https://drive.google.com/file/d/1OZKWhSHaJTmKEy00bU3DnF5YTvIBzEQi/view?usp=sharing" />
-  <img src="https://img.shields.io/badge/MediaPipe-Pose_Detection-blue" />
-  <img src="https://img.shields.io/badge/MongoDB-Database-green?logo=mongodb" />
-</p>
-
 ---
 
 ## 📌 Table of Contents
